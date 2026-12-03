@@ -46,3 +46,6 @@ jobs:
           plugin_languages_details: lines, bytes-size
           plugin_languages_limit: 4
           plugin_languages_analysis_timeout: 15
+          plugin_topics: yes
+          plugin_topics_limit: 0
+          plugin_topics_mode: icons
